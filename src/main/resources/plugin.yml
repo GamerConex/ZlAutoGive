@@ -1,0 +1,15 @@
+name: ZlAutoGive
+version: 1.0.0
+main: studios.zeralyth.zlautogive.ZlAutoGive
+api-version: 1.16
+author: Zeralyth Studios
+
+commands:
+  zlautogive:
+    description: Main command for ZlAutoGive
+
+permissions:
+  zlautogive.admin:
+    description: Allows managing ZlAutoGive
+    default: op
+

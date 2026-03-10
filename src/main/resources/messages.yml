@@ -1,0 +1,17 @@
+prefix: "&x&0&0&7&f&f&f&lZlAutoGive &8» "
+
+no-permission: "%prefix%&cYou do not have permission to use this command."
+
+enabled-pending-restart: "%prefix%&aSystem enabled. &7Will apply after server restart."
+disabled-pending-restart: "%prefix%&cSystem disabled. &7Will apply after server restart."
+
+inventory-full: "%prefix%&cYour inventory is full! Dropped &b%amount%x &f%item%"
+
+reloaded: "%prefix%&aConfiguration and messages reloaded successfully."
+
+help: |
+  %prefix%&fAvailable commands:
+  &8- &b/zlautogive on &7Enable the system (restart required)
+  &8- &b/zlautogive off &7Disable the system (restart required)
+  &8- &b/zlautogive reload &7Reload configuration and messages
+
